@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+Thumbs.db
+.pytest_cache/
+.ruff_cache/
+data/
+*.zip
+*.partial
+*.h5
+*.mp4
+*.bmp
+outputs/

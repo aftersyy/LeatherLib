@@ -1,0 +1,6795 @@
+{
+  "overall": {
+    "groups": 1500,
+    "evaluable": 1499,
+    "common_stage": {
+      "found": 1458,
+      "evaluated": 1499,
+      "unknown": 1,
+      "fraction": 0.9726484322881921
+    },
+    "fixed_first_stage": {
+      "found": 1356,
+      "evaluated": 1499,
+      "unknown": 1,
+      "fraction": 0.904603068712475
+    },
+    "all_stages": {
+      "found": 1276,
+      "evaluated": 1499,
+      "unknown": 1,
+      "fraction": 0.8512341561040694
+    },
+    "between_mean_cv_pct": {
+      "n_valid": 1458,
+      "n_materials": 100,
+      "median": 1.2283583770681321,
+      "p90": 4.805861793649258,
+      "maximum": 7.882794389411355
+    },
+    "between_mean_sd_n": {
+      "n_valid": 1458,
+      "n_materials": 100,
+      "median": 0.012317531584616234,
+      "p90": 0.15461826655120353,
+      "maximum": 0.3203026077783283
+    },
+    "within_sd_rms_target_pct": {
+      "n_valid": 1458,
+      "n_materials": 100,
+      "median": 1.910087390603024,
+      "p90": 3.225435729870256,
+      "maximum": 4.387644203959682
+    },
+    "translation_nrms_pct": {
+      "n_valid": 1100,
+      "n_materials": 100,
+      "median": 0.019737336214565766,
+      "p90": 0.030240730451092983,
+      "maximum": 0.4686335252381298
+    },
+    "rotation_nrms_pct": {
+      "n_valid": 399,
+      "n_materials": 100,
+      "median": 0.17091042404718954,
+      "p90": 0.39630231806445876,
+      "maximum": 0.8476448944774854
+    }
+  },
+  "by_material": [
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.6710990320105283,
+        "p90": 4.904256580311517,
+        "maximum": 5.906045459063095
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.01846881256445916,
+        "p90": 0.18652953837221956,
+        "maximum": 0.1883469959725099
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.0444421022943704,
+        "p90": 2.5546604238629524,
+        "maximum": 2.6059500173275243
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019004151034641124,
+        "p90": 0.021700485986692043,
+        "maximum": 0.022082413308271508
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1305575225164148,
+        "p90": 0.23769592457562147,
+        "maximum": 0.23769592457562147
+      },
+      "material_id": "Leather_001"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.7478632124138028,
+        "p90": 6.1660723830109,
+        "maximum": 6.987979013944712
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.01596779001526753,
+        "p90": 0.21868472085356452,
+        "maximum": 0.25000658133554354
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8574764939552229,
+        "p90": 2.8266563000407756,
+        "maximum": 3.1375966396086503
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01447830894504072,
+        "p90": 0.02501748888101263,
+        "maximum": 0.03351781189914453
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.09637241017503942,
+        "p90": 0.14625891010009734,
+        "maximum": 0.14625891010009734
+      },
+      "material_id": "Leather_002"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.1672031883430907,
+        "p90": 3.47473468136749,
+        "maximum": 4.791620255955921
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010323924214379816,
+        "p90": 0.13689493730424132,
+        "maximum": 0.18807243717803535
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.0013408516251827,
+        "p90": 3.1336395015926013,
+        "maximum": 3.185013331981897
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018868531842825824,
+        "p90": 0.020983884511345724,
+        "maximum": 0.02140820942812424
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.13754529512371746,
+        "p90": 0.3492062672920599,
+        "maximum": 0.3492062672920599
+      },
+      "material_id": "Leather_003"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.8955730141295218,
+        "p90": 4.487812303053398,
+        "maximum": 5.444856966409783
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.012551797615487269,
+        "p90": 0.18342281644047675,
+        "maximum": 0.21376869898666417
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.7749916643921833,
+        "p90": 2.4213224966929934,
+        "maximum": 2.4474678532452616
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01986513823817656,
+        "p90": 0.03136652131949168,
+        "maximum": 0.14010465819717022
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.19624988768420962,
+        "p90": 0.3514413791291898,
+        "maximum": 0.3514413791291898
+      },
+      "material_id": "Leather_004"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.145990319355507,
+        "p90": 4.244456465616935,
+        "maximum": 6.8586322561577795
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.00964284174101405,
+        "p90": 0.06517583722042698,
+        "maximum": 0.17473691864093338
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8176143039917503,
+        "p90": 2.774582984658827,
+        "maximum": 2.8720114867793156
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01905410028386661,
+        "p90": 0.033287562289067686,
+        "maximum": 0.09934927887055969
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.22477812525024546,
+        "p90": 0.5824865635171254,
+        "maximum": 0.5824865635171254
+      },
+      "material_id": "Leather_005"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8705522395169774,
+        "p90": 5.462139334580656,
+        "maximum": 5.57287302574869
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.019573604763936176,
+        "p90": 0.21189947145784538,
+        "maximum": 0.2225966092097951
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 2.2033384340759627,
+        "p90": 3.253396016740627,
+        "maximum": 3.440916405207318
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018311938993918548,
+        "p90": 0.02382948857111821,
+        "maximum": 0.02415506560641532
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.2041675686564494,
+        "p90": 0.6377218213691647,
+        "maximum": 0.6377218213691647
+      },
+      "material_id": "Leather_006"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.1219769691378823,
+        "p90": 3.1316126975859424,
+        "maximum": 4.529352885837862
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.008921258334345518,
+        "p90": 0.12331729112513902,
+        "maximum": 0.178918525982406
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8351718085347641,
+        "p90": 3.2752762416762,
+        "maximum": 3.3060966651342025
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.021437341681462933,
+        "p90": 0.027622040122138723,
+        "maximum": 0.030789298296612262
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.08387639477146744,
+        "p90": 0.19609813465078096,
+        "maximum": 0.19609813465078096
+      },
+      "material_id": "Leather_007"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.9496470153849644,
+        "p90": 4.238989199613615,
+        "maximum": 5.673249738289842
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.016261719224347267,
+        "p90": 0.16708985572778431,
+        "maximum": 0.22973217117319075
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9356679438863336,
+        "p90": 3.2024141176697616,
+        "maximum": 3.274518680769546
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018949561312644643,
+        "p90": 0.11817345546337156,
+        "maximum": 0.16923844698837107
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.39630231806445876,
+        "p90": 0.8476448944774854,
+        "maximum": 0.8476448944774854
+      },
+      "material_id": "Leather_008"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.0224840489348639,
+        "p90": 4.706055753965634,
+        "maximum": 5.454149348989959
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010531271491638355,
+        "p90": 0.18904849759267536,
+        "maximum": 0.2135459513481532
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8305322831295836,
+        "p90": 3.0550664331679935,
+        "maximum": 3.1797676535622035
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020946800962858645,
+        "p90": 0.02493126430109693,
+        "maximum": 0.030194024416273064
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.36307082957150927,
+        "p90": 0.46748505440571275,
+        "maximum": 0.46748505440571275
+      },
+      "material_id": "Leather_009"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.3946816551070895,
+        "p90": 4.649183634743156,
+        "maximum": 5.483856881408552
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.008878543714677004,
+        "p90": 0.17007190601101885,
+        "maximum": 0.21608821791833324
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.053015954712138,
+        "p90": 3.228944901686422,
+        "maximum": 3.4643731864614127
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020552844574422274,
+        "p90": 0.024076097964175504,
+        "maximum": 0.029819107454664148
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.22324317856847867,
+        "p90": 0.39892658502165385,
+        "maximum": 0.39892658502165385
+      },
+      "material_id": "Leather_010"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.0158800409170585,
+        "p90": 4.61242664123091,
+        "maximum": 5.046775057494001
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010198685687472,
+        "p90": 0.18521447683873837,
+        "maximum": 0.19931457336592917
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8401866764780586,
+        "p90": 3.243714921084829,
+        "maximum": 3.512786090130224
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02015261418753851,
+        "p90": 0.02598179365899321,
+        "maximum": 0.03191728606173852
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.16861318556565003,
+        "p90": 0.4810905237817986,
+        "maximum": 0.4810905237817986
+      },
+      "material_id": "Leather_011"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.7269088189012555,
+        "p90": 4.811959314328903,
+        "maximum": 5.81641958832776
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.007010506924367598,
+        "p90": 0.19449197446877323,
+        "maximum": 0.23566734125631647
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.7410535159546232,
+        "p90": 3.0616603628149948,
+        "maximum": 3.5284377465547143
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018489764376599393,
+        "p90": 0.026174090190670334,
+        "maximum": 0.3397014833087963
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.23190103592114866,
+        "p90": 0.5741553908590432,
+        "maximum": 0.5741553908590432
+      },
+      "material_id": "Leather_012"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.8548729449601328,
+        "p90": 4.40765404909044,
+        "maximum": 4.6856433565528635
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.006663297389963957,
+        "p90": 0.15549958792601531,
+        "maximum": 0.1852869129688187
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8102948799212186,
+        "p90": 3.120116747765626,
+        "maximum": 3.201437806797347
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019873093657951077,
+        "p90": 0.030332288035729,
+        "maximum": 0.03359938549038775
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.12842333691140045,
+        "p90": 0.1993149841521605,
+        "maximum": 0.1993149841521605
+      },
+      "material_id": "Leather_013"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.9314386794300454,
+        "p90": 4.679728176080086,
+        "maximum": 4.852544174728329
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.009285046588143431,
+        "p90": 0.1837535674215769,
+        "maximum": 0.1957579402778057
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9198234662667595,
+        "p90": 3.3902896081270657,
+        "maximum": 3.705785572144756
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02054246518964208,
+        "p90": 0.027569359722767754,
+        "maximum": 0.028519149805563897
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.24591386048331101,
+        "p90": 0.6223092950637135,
+        "maximum": 0.6223092950637135
+      },
+      "material_id": "Leather_014"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.256250985856238,
+        "p90": 3.7377697466168884,
+        "maximum": 5.676930924396921
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.009596997633400273,
+        "p90": 0.1046805003571831,
+        "maximum": 0.1313581900289152
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.5709178770875958,
+        "p90": 2.7356002225711937,
+        "maximum": 2.8290550202380937
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019177222142586846,
+        "p90": 0.022433856082056326,
+        "maximum": 0.023386517808470966
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1517488833918733,
+        "p90": 0.26294384603872645,
+        "maximum": 0.26294384603872645
+      },
+      "material_id": "Leather_015"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.0017938705088394,
+        "p90": 5.48969896034811,
+        "maximum": 5.586972528780511
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.009621352720858478,
+        "p90": 0.21624379391223858,
+        "maximum": 0.22739403961963042
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.858345810644609,
+        "p90": 2.9881585953804346,
+        "maximum": 3.1438583757281444
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019430973950627938,
+        "p90": 0.026844854083203768,
+        "maximum": 0.046255224570835335
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.22262371747632353,
+        "p90": 0.444416836779446,
+        "maximum": 0.444416836779446
+      },
+      "material_id": "Leather_016"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.5818979712073088,
+        "p90": 1.9060241082645601,
+        "maximum": 5.3337319973346995
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.006763278492104414,
+        "p90": 0.03632204597949699,
+        "maximum": 0.2142900388004724
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8951409894966045,
+        "p90": 2.9618905826239144,
+        "maximum": 3.654659977982913
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020165431802018168,
+        "p90": 0.026042146875935854,
+        "maximum": 0.2864643691561691
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.16502486771768857,
+        "p90": 0.3086190271289711,
+        "maximum": 0.3086190271289711
+      },
+      "material_id": "Leather_017"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.0113820918566383,
+        "p90": 6.093754591740902,
+        "maximum": 7.0717919756086
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.009071725785064683,
+        "p90": 0.07267832975795069,
+        "maximum": 0.20615514516568972
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9662603005619443,
+        "p90": 2.75363132128664,
+        "maximum": 3.3658619470403544
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019644955923675603,
+        "p90": 0.026437134671163282,
+        "maximum": 0.04053212385934358
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.19901602977457003,
+        "p90": 0.2999097098793046,
+        "maximum": 0.2999097098793046
+      },
+      "material_id": "Leather_018"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.6809070200694171,
+        "p90": 4.011991149386041,
+        "maximum": 4.989381840687659
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.007192872272449978,
+        "p90": 0.15707813384107072,
+        "maximum": 0.201722890196217
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.99703043768963,
+        "p90": 2.8297594722130173,
+        "maximum": 3.1111684439751723
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.016850665208526776,
+        "p90": 0.026649608785755223,
+        "maximum": 0.42199959656737707
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.21016237963115567,
+        "p90": 0.40536007713350436,
+        "maximum": 0.40536007713350436
+      },
+      "material_id": "Leather_019"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.0132481114261342,
+        "p90": 3.442690425196788,
+        "maximum": 4.214594950746543
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.016524734852934646,
+        "p90": 0.04213083228951876,
+        "maximum": 0.16679461983287067
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8801923558437974,
+        "p90": 3.064573495845504,
+        "maximum": 3.1682772579165244
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01977086191267814,
+        "p90": 0.026278853237125845,
+        "maximum": 0.037271100653420174
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.17698344695425317,
+        "p90": 0.5664656401793557,
+        "maximum": 0.5664656401793557
+      },
+      "material_id": "Leather_020"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.9353010793347923,
+        "p90": 3.5802860703913364,
+        "maximum": 3.973926636695956
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.012452882061221098,
+        "p90": 0.03831347035535839,
+        "maximum": 0.14417219582166915
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8008864842254848,
+        "p90": 3.0610697259412274,
+        "maximum": 3.331902058029302
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01955803044168152,
+        "p90": 0.021744989147064835,
+        "maximum": 0.03955879903235289
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.10848199344128336,
+        "p90": 0.2850908637855832,
+        "maximum": 0.2850908637855832
+      },
+      "material_id": "Leather_021"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.416185252917458,
+        "p90": 5.3459110477564264,
+        "maximum": 5.512517731639962
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.021745001418080733,
+        "p90": 0.20602638921575042,
+        "maximum": 0.22167978023095442
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9542046346021456,
+        "p90": 3.4057986506866498,
+        "maximum": 3.544287128048999
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018698279034176403,
+        "p90": 0.025294443989151427,
+        "maximum": 0.0279132458398115
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.24253529113246336,
+        "p90": 0.46733719815513614,
+        "maximum": 0.46733719815513614
+      },
+      "material_id": "Leather_022"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.0122033672175144,
+        "p90": 7.081630624687448,
+        "maximum": 7.470447859719618
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.01214899679267691,
+        "p90": 0.11274318350833076,
+        "maximum": 0.1485523544058063
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9587065061159075,
+        "p90": 3.229026405697994,
+        "maximum": 3.4813384240983924
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020561217977899778,
+        "p90": 0.026964739278448887,
+        "maximum": 0.027843608964841404
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.24121912992329433,
+        "p90": 0.34710693478212534,
+        "maximum": 0.34710693478212534
+      },
+      "material_id": "Leather_023"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.8331855862745275,
+        "p90": 3.7812053371880467,
+        "maximum": 3.80923776863888
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010426066716639525,
+        "p90": 0.06267945520941978,
+        "maximum": 0.15163615626188157
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.6738898008501992,
+        "p90": 2.9687437948425783,
+        "maximum": 3.5928067652140814
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020676486705035812,
+        "p90": 0.025279148852977457,
+        "maximum": 0.02565398349657815
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1552844065915244,
+        "p90": 0.3074513417699442,
+        "maximum": 0.3074513417699442
+      },
+      "material_id": "Leather_024"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9842327429780486,
+        "p90": 5.3682767512964675,
+        "maximum": 5.753988907339653
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.017190404241154252,
+        "p90": 0.19920949114024902,
+        "maximum": 0.23339345932457764
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8951685269881082,
+        "p90": 3.336133905158679,
+        "maximum": 3.378061577369007
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01697845796273604,
+        "p90": 0.029082839047409433,
+        "maximum": 0.02996962566246432
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.12533846345694388,
+        "p90": 0.13820288403572537,
+        "maximum": 0.13820288403572537
+      },
+      "material_id": "Leather_025"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.5314565123441174,
+        "p90": 4.374778393343186,
+        "maximum": 6.009302000624554
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.016897409689899334,
+        "p90": 0.029782714618842337,
+        "maximum": 0.12668829038596577
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9548166666350553,
+        "p90": 2.873846082288513,
+        "maximum": 3.215380709144336
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020466263681177394,
+        "p90": 0.028201284396751777,
+        "maximum": 0.03783637730875857
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1381284349827611,
+        "p90": 0.1684834948439237,
+        "maximum": 0.1684834948439237
+      },
+      "material_id": "Leather_026"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.068891545261304,
+        "p90": 6.253333378381621,
+        "maximum": 7.209602316792998
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010874968226676999,
+        "p90": 0.19706094688862416,
+        "maximum": 0.25234281513660833
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.923919447157517,
+        "p90": 3.078172754013223,
+        "maximum": 3.223624958657672
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.021618613753314416,
+        "p90": 0.024945340339858593,
+        "maximum": 0.028552916458016882
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14706006019018752,
+        "p90": 0.2543686891706881,
+        "maximum": 0.2543686891706881
+      },
+      "material_id": "Leather_027"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.6018195645240078,
+        "p90": 5.892406254030718,
+        "maximum": 7.796735608966168
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.006980614503367902,
+        "p90": 0.07971458907330373,
+        "maximum": 0.2347433768685646
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.9052602777256549,
+        "p90": 3.4521404053100726,
+        "maximum": 3.633434517269321
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01769409288716802,
+        "p90": 0.026096327605474708,
+        "maximum": 0.04690291026128189
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.08020055690199276,
+        "p90": 0.1562609760420259,
+        "maximum": 0.1562609760420259
+      },
+      "material_id": "Leather_028"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.6535162763535842,
+        "p90": 4.822116336281923,
+        "maximum": 5.305853483783278
+      },
+      "between_mean_sd_n": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 0.017680414999618504,
+        "p90": 0.1943411280742487,
+        "maximum": 0.21575024182467117
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.8890795069996718,
+        "p90": 2.7953748066118624,
+        "maximum": 2.9483005201354184
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01962919365677105,
+        "p90": 0.03507548431714743,
+        "maximum": 0.035189466874629774
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.19982682302116003,
+        "p90": 0.4043663065255563,
+        "maximum": 0.4043663065255563
+      },
+      "material_id": "Leather_029"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.1008928961068425,
+        "p90": 2.8636496548860673,
+        "maximum": 5.752015719111172
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.008846071745134382,
+        "p90": 0.11262583152349072,
+        "maximum": 0.23196513257514573
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.821207762704109,
+        "p90": 2.9594271861428907,
+        "maximum": 2.999400668167558
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018924501968757362,
+        "p90": 0.027893782259494782,
+        "maximum": 0.029983109423767005
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1388794862305184,
+        "p90": 0.18975280747318982,
+        "maximum": 0.18975280747318982
+      },
+      "material_id": "Leather_030"
+    },
+    {
+      "groups": 15,
+      "evaluable": 14,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 14,
+        "unknown": 1,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 14,
+        "unknown": 1,
+        "fraction": 0.9285714285714286
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 14,
+        "unknown": 1,
+        "fraction": 0.9285714285714286
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.3977031918665512,
+        "p90": 6.018065491154541,
+        "maximum": 6.550196930185751
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.01349601999080595,
+        "p90": 0.18829232853119163,
+        "maximum": 0.24095897452527418
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8698918474446564,
+        "p90": 3.0157825702590646,
+        "maximum": 3.4674240209938367
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.017973594941701615,
+        "p90": 0.024138826367936756,
+        "maximum": 0.024788601403670625
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 3,
+        "n_materials": 1,
+        "median": 0.32828210133042207,
+        "p90": 0.5918305500481958,
+        "maximum": 0.5918305500481958
+      },
+      "material_id": "Leather_031"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 11,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.7333333333333333
+      },
+      "all_stages": {
+        "found": 11,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.7333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.1055416795751525,
+        "p90": 4.581987323155468,
+        "maximum": 5.551761928334552
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.016422384590906555,
+        "p90": 0.1806145410861422,
+        "maximum": 0.22315372739892086
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8776797437321187,
+        "p90": 2.81552579698786,
+        "maximum": 2.994857228192353
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019737336214565766,
+        "p90": 0.03645821975256932,
+        "maximum": 0.055290936123834136
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.21346493250254137,
+        "p90": 0.4446463975277083,
+        "maximum": 0.4446463975277083
+      },
+      "material_id": "Leather_032"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "fixed_first_stage": {
+        "found": 8,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.5333333333333333
+      },
+      "all_stages": {
+        "found": 6,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.4
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 12,
+        "n_materials": 1,
+        "median": 2.2106809277267,
+        "p90": 5.740594676049245,
+        "maximum": 6.924903103631452
+      },
+      "between_mean_sd_n": {
+        "n_valid": 12,
+        "n_materials": 1,
+        "median": 0.013678455128127695,
+        "p90": 0.2304127962258896,
+        "maximum": 0.2658931258954024
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 12,
+        "n_materials": 1,
+        "median": 1.8057475279520043,
+        "p90": 2.913518694455957,
+        "maximum": 3.203507660304673
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.021182895052484357,
+        "p90": 0.025469614168220935,
+        "maximum": 0.03498885832398989
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14057780949338464,
+        "p90": 0.22724180762015422,
+        "maximum": 0.22724180762015422
+      },
+      "material_id": "Leather_033"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "all_stages": {
+        "found": 11,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.7333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.8546718245500758,
+        "p90": 4.439048642617808,
+        "maximum": 4.800416555465624
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.008572125251020215,
+        "p90": 0.16522947738684987,
+        "maximum": 0.17737203277001945
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.416432107454372,
+        "p90": 3.1481350516516056,
+        "maximum": 3.538554766017885
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018609983664009153,
+        "p90": 0.03134473909884616,
+        "maximum": 0.04304409537790658
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.09854143883160421,
+        "p90": 0.1734428830311551,
+        "maximum": 0.1734428830311551
+      },
+      "material_id": "Leather_034"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.1629981949695145,
+        "p90": 5.264440144156592,
+        "maximum": 7.619407862309245
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.014572769663619043,
+        "p90": 0.15898771302540254,
+        "maximum": 0.309341353180757
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8289615761529054,
+        "p90": 3.1441643317250203,
+        "maximum": 3.315776043997888
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.022345458701008996,
+        "p90": 0.02620727212232207,
+        "maximum": 0.028427162978470706
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14567593974202947,
+        "p90": 0.3609006857292133,
+        "maximum": 0.3609006857292133
+      },
+      "material_id": "Leather_035"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.9534643841699034,
+        "p90": 2.994288727684525,
+        "maximum": 3.679028349219352
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.010125934349000481,
+        "p90": 0.029724123014220033,
+        "maximum": 0.11810666253326577
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.914130897633147,
+        "p90": 3.297310725475632,
+        "maximum": 3.969380919515677
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020100859975433438,
+        "p90": 0.02637597595024365,
+        "maximum": 0.3171330259688264
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.12689929522465887,
+        "p90": 0.34758079702313444,
+        "maximum": 0.34758079702313444
+      },
+      "material_id": "Leather_036"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.6899919909756689,
+        "p90": 5.177019764462348,
+        "maximum": 6.265960551056787
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.017048912338730054,
+        "p90": 0.08808795122995808,
+        "maximum": 0.197628345590296
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8198671363228416,
+        "p90": 2.9865499141810345,
+        "maximum": 3.0208812417914044
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02193132211382374,
+        "p90": 0.028010219827148776,
+        "maximum": 0.032980925494824266
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.3141631388760488,
+        "p90": 0.5952481536384152,
+        "maximum": 0.5952481536384152
+      },
+      "material_id": "Leather_037"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.1295914638907265,
+        "p90": 4.714111708158899,
+        "maximum": 4.802760273171493
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.013614115762582035,
+        "p90": 0.12482776864940323,
+        "maximum": 0.17429324650661365
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.9609374758479243,
+        "p90": 2.995970255040349,
+        "maximum": 3.098138429674845
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.022429411764865414,
+        "p90": 0.02721288290542737,
+        "maximum": 0.0351052253507253
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14346614546729033,
+        "p90": 0.20277048919729432,
+        "maximum": 0.20277048919729432
+      },
+      "material_id": "Leather_038"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.6346522980212184,
+        "p90": 5.203023851232176,
+        "maximum": 5.631089401147459
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.021271940619529552,
+        "p90": 0.1088694955878989,
+        "maximum": 0.1461554000140896
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9241797152588571,
+        "p90": 3.2379793576578018,
+        "maximum": 3.7837122295691867
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.0192919967051285,
+        "p90": 0.027842958491756546,
+        "maximum": 0.03703105361421344
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11497493133419356,
+        "p90": 0.2609727712732803,
+        "maximum": 0.2609727712732803
+      },
+      "material_id": "Leather_039"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.6703728553548081,
+        "p90": 3.3263168516135666,
+        "maximum": 4.2586310554129545
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.011220193623063746,
+        "p90": 0.13606014713510065,
+        "maximum": 0.1649787042196202
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8605726997706624,
+        "p90": 3.023999979002958,
+        "maximum": 3.2837857377650668
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01931773423986862,
+        "p90": 0.02544003184442667,
+        "maximum": 0.02555472060347807
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.08985080981992073,
+        "p90": 0.2592989322426825,
+        "maximum": 0.2592989322426825
+      },
+      "material_id": "Leather_040"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.7811307044159777,
+        "p90": 5.579332168388799,
+        "maximum": 7.015308926623827
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.010084019544629525,
+        "p90": 0.07157079667695906,
+        "maximum": 0.21902236739163997
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.9179136318854897,
+        "p90": 3.338907516992664,
+        "maximum": 3.7906501957441074
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.017408456967785573,
+        "p90": 0.03359163219098543,
+        "maximum": 0.03655315560020352
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11686654597373988,
+        "p90": 0.16998788133537276,
+        "maximum": 0.16998788133537276
+      },
+      "material_id": "Leather_041"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "fixed_first_stage": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.4952093895245604,
+        "p90": 4.552513297670773,
+        "maximum": 4.97619564480629
+      },
+      "between_mean_sd_n": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 0.015041496128648002,
+        "p90": 0.17924803840735745,
+        "maximum": 0.2027292857111946
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.8589315240832696,
+        "p90": 3.3981761372409838,
+        "maximum": 4.214205251916153
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.022019165650560488,
+        "p90": 0.026786873183627984,
+        "maximum": 0.03337708339331214
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11209000300743824,
+        "p90": 0.17173918008944591,
+        "maximum": 0.17173918008944591
+      },
+      "material_id": "Leather_042"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.4599867853403463,
+        "p90": 3.365960674507973,
+        "maximum": 3.411749695007197
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010977327457880695,
+        "p90": 0.06039365844636927,
+        "maximum": 0.11881551947925323
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8523601386688862,
+        "p90": 3.510769409051702,
+        "maximum": 3.5154080531017846
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01902615871306718,
+        "p90": 0.02631476554126464,
+        "maximum": 0.02827767251247545
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.17616774277813663,
+        "p90": 0.284994124631354,
+        "maximum": 0.284994124631354
+      },
+      "material_id": "Leather_043"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.7310843756750611,
+        "p90": 6.063825389427699,
+        "maximum": 7.436282624263227
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.015631464267570082,
+        "p90": 0.14709141959648245,
+        "maximum": 0.18734173764637152
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9674916803059015,
+        "p90": 2.879069024864378,
+        "maximum": 3.065300110142101
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018506481601157233,
+        "p90": 0.02590103903754039,
+        "maximum": 0.032749365596520884
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.17091042404718954,
+        "p90": 0.27158885552313417,
+        "maximum": 0.27158885552313417
+      },
+      "material_id": "Leather_044"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.9371195549960426,
+        "p90": 5.186261496726302,
+        "maximum": 6.526224673151164
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.015888462396490638,
+        "p90": 0.19365980554857476,
+        "maximum": 0.20435623156367444
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8988395471789252,
+        "p90": 2.823001091866108,
+        "maximum": 3.697825560722054
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.023288610859051203,
+        "p90": 0.026980222007167567,
+        "maximum": 0.028125393891381575
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14669139553394492,
+        "p90": 0.34863787790605877,
+        "maximum": 0.34863787790605877
+      },
+      "material_id": "Leather_045"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.9122393437258182,
+        "p90": 4.821028891040479,
+        "maximum": 5.927985234492246
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.02083983848073134,
+        "p90": 0.038421459244200006,
+        "maximum": 0.19380749561044283
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.0064964745204246,
+        "p90": 2.8560661497582536,
+        "maximum": 2.9963445082915503
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020621716690043885,
+        "p90": 0.027811286832310114,
+        "maximum": 0.02817264202987451
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.16841985442971383,
+        "p90": 0.18162956958622933,
+        "maximum": 0.18162956958622933
+      },
+      "material_id": "Leather_046"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "fixed_first_stage": {
+        "found": 10,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.6666666666666666
+      },
+      "all_stages": {
+        "found": 9,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.6
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 2.39453243196578,
+        "p90": 6.177308418429409,
+        "maximum": 7.882794389411355
+      },
+      "between_mean_sd_n": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 0.03092811401504066,
+        "p90": 0.24831141114030955,
+        "maximum": 0.3203026077783283
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.841104292439506,
+        "p90": 2.6977917693680977,
+        "maximum": 3.6345513358061625
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.025564410770477934,
+        "p90": 0.10910222311859591,
+        "maximum": 0.11861792283312098
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14606244492566767,
+        "p90": 0.5132680282502289,
+        "maximum": 0.5132680282502289
+      },
+      "material_id": "Leather_047"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.1648965718853745,
+        "p90": 2.5365107403656535,
+        "maximum": 2.8909259113333157
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.008002635592841853,
+        "p90": 0.10079586069987538,
+        "maximum": 0.11921356677522775
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9330518600968511,
+        "p90": 3.254361791330923,
+        "maximum": 3.802363705177794
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018429803369423663,
+        "p90": 0.03087010471273734,
+        "maximum": 0.0436406348676429
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.13814405440828034,
+        "p90": 0.1843347930514444,
+        "maximum": 0.1843347930514444
+      },
+      "material_id": "Leather_048"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.30745727884392,
+        "p90": 6.453284500142819,
+        "maximum": 7.363204779339155
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.009481377341535624,
+        "p90": 0.19718190711559597,
+        "maximum": 0.25950380765778003
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.981192701887912,
+        "p90": 3.1894747050730663,
+        "maximum": 3.6034947354559352
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02019976518312654,
+        "p90": 0.030501189257617516,
+        "maximum": 0.044184731922708324
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.09059163741328304,
+        "p90": 0.19696286365859894,
+        "maximum": 0.19696286365859894
+      },
+      "material_id": "Leather_049"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.2624033861582529,
+        "p90": 4.984333990111678,
+        "maximum": 5.715157682305495
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.009395906896803646,
+        "p90": 0.20313486569957173,
+        "maximum": 0.23202559528447966
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.936075134549603,
+        "p90": 3.258442425955273,
+        "maximum": 3.470006108407446
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02051474482908485,
+        "p90": 0.028702849688587308,
+        "maximum": 0.0639665722238042
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.15738693970706102,
+        "p90": 0.3782437159497867,
+        "maximum": 0.3782437159497867
+      },
+      "material_id": "Leather_050"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.099427275142394,
+        "p90": 5.210744384618999,
+        "maximum": 5.355211213717256
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.013184834175619642,
+        "p90": 0.085296679442838,
+        "maximum": 0.2034751258258343
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8666027427602538,
+        "p90": 3.370228685819882,
+        "maximum": 3.4000603477137554
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019948724435353983,
+        "p90": 0.027238560305916728,
+        "maximum": 0.03550722485587762
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14432323985294618,
+        "p90": 0.39301655604782504,
+        "maximum": 0.39301655604782504
+      },
+      "material_id": "Leather_051"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.7508619966813332,
+        "p90": 2.849267502618595,
+        "maximum": 3.977468438808317
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010454399036317754,
+        "p90": 0.03928111358421099,
+        "maximum": 0.15461826655120353
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.88118990920846,
+        "p90": 3.3754989269444384,
+        "maximum": 3.5770295029494843
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020804714671099078,
+        "p90": 0.030010728420077203,
+        "maximum": 0.39703287161778655
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.2427071529778333,
+        "p90": 0.5947938073962696,
+        "maximum": 0.5947938073962696
+      },
+      "material_id": "Leather_052"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.622218106153901,
+        "p90": 4.075873497536469,
+        "maximum": 4.373243133789132
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.014418574241029576,
+        "p90": 0.16428650278744455,
+        "maximum": 0.1752252103857579
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.873649132751342,
+        "p90": 3.3007071102830396,
+        "maximum": 3.6111321815065565
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020136838377422858,
+        "p90": 0.039712214975566915,
+        "maximum": 0.24606079943456577
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.15035195939261312,
+        "p90": 0.30361363556104176,
+        "maximum": 0.30361363556104176
+      },
+      "material_id": "Leather_053"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.2306971442631622,
+        "p90": 3.6982970075917225,
+        "maximum": 5.8058235390084025
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.009342713162718229,
+        "p90": 0.12373200863278623,
+        "maximum": 0.23484825851965216
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.863682847804369,
+        "p90": 3.0709437128291475,
+        "maximum": 3.906221737091225
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02308310774395985,
+        "p90": 0.026509399283778785,
+        "maximum": 0.08966557458782894
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11988334490716875,
+        "p90": 0.18591869564460184,
+        "maximum": 0.18591869564460184
+      },
+      "material_id": "Leather_054"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.7195791697599242,
+        "p90": 2.5084657886292123,
+        "maximum": 4.914193196194892
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.008237728036418623,
+        "p90": 0.02482308900224698,
+        "maximum": 0.199578413137199
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8676780751520148,
+        "p90": 3.0386127227884834,
+        "maximum": 3.05067616251656
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.017371099565989347,
+        "p90": 0.025602671157517288,
+        "maximum": 0.04781478819989678
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11313075831255769,
+        "p90": 0.21166680877804775,
+        "maximum": 0.21166680877804775
+      },
+      "material_id": "Leather_055"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.4722245759839632,
+        "p90": 5.2982234031271975,
+        "maximum": 6.239887273854985
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.012574171277240975,
+        "p90": 0.21312360795494048,
+        "maximum": 0.25038052317274995
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8223652610665027,
+        "p90": 3.0549220871845257,
+        "maximum": 3.207469327061583
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02254408277312849,
+        "p90": 0.025853237115946285,
+        "maximum": 0.026027080211364552
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.08842799596853157,
+        "p90": 0.2985653276549997,
+        "maximum": 0.2985653276549997
+      },
+      "material_id": "Leather_056"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.8931254115034984,
+        "p90": 3.104133763948186,
+        "maximum": 4.063540232480006
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.007367636004141771,
+        "p90": 0.07339496186118408,
+        "maximum": 0.12522802959285764
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.827714732978335,
+        "p90": 3.204262109658531,
+        "maximum": 3.2364679758990276
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01660674913778641,
+        "p90": 0.02984967848712064,
+        "maximum": 0.038501408404147626
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.23559249826195777,
+        "p90": 0.39831767970511045,
+        "maximum": 0.39831767970511045
+      },
+      "material_id": "Leather_057"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.0678216894479018,
+        "p90": 3.4316660842821833,
+        "maximum": 4.346315313815871
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.010591509217998023,
+        "p90": 0.07401285953723553,
+        "maximum": 0.13690273197278588
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.9139737589468284,
+        "p90": 3.4172970338058923,
+        "maximum": 3.711495994927411
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.016662460197083843,
+        "p90": 0.020579441788944657,
+        "maximum": 0.030240730451092983
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.09825300177813856,
+        "p90": 0.151179883822579,
+        "maximum": 0.151179883822579
+      },
+      "material_id": "Leather_058"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.7661975813737127,
+        "p90": 4.699109654710741,
+        "maximum": 5.155959299061614
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.011391914851291287,
+        "p90": 0.11743072358901449,
+        "maximum": 0.20733865872416118
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8890563559684541,
+        "p90": 3.1876672474112633,
+        "maximum": 3.445350622543809
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019881860657106742,
+        "p90": 0.03100984419852957,
+        "maximum": 0.032335025417694174
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.45315738641023895,
+        "p90": 0.6319281470834041,
+        "maximum": 0.6319281470834041
+      },
+      "material_id": "Leather_059"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9906268896014248,
+        "p90": 5.162173750020696,
+        "maximum": 5.274221754615492
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010390598935355709,
+        "p90": 0.20719067441375968,
+        "maximum": 0.2075738019059438
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9644034307587381,
+        "p90": 3.3668873514149955,
+        "maximum": 3.5621106046660342
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020829152986856118,
+        "p90": 0.03296043106595627,
+        "maximum": 0.05435576609037724
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.17529320809843676,
+        "p90": 0.30531446827821646,
+        "maximum": 0.30531446827821646
+      },
+      "material_id": "Leather_060"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.8354505806480577,
+        "p90": 3.7546383284867337,
+        "maximum": 5.405760140927136
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010958951498388887,
+        "p90": 0.027488177886057105,
+        "maximum": 0.11987054541399388
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9238739958035194,
+        "p90": 3.2961823018857666,
+        "maximum": 3.305339987002575
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01815301013137448,
+        "p90": 0.026214058890739966,
+        "maximum": 0.04567322229803373
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14994076263474546,
+        "p90": 0.19496177402021878,
+        "maximum": 0.19496177402021878
+      },
+      "material_id": "Leather_061"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "fixed_first_stage": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "all_stages": {
+        "found": 11,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.7333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.0916304835404314,
+        "p90": 5.137743796814966,
+        "maximum": 6.016866764165513
+      },
+      "between_mean_sd_n": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 0.008513680439854555,
+        "p90": 0.12934053311313273,
+        "maximum": 0.24119997107717214
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.5400431004385664,
+        "p90": 3.4994428640512822,
+        "maximum": 4.280446677127143
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020899277317023637,
+        "p90": 0.026141536232648224,
+        "maximum": 0.2105659312975492
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14395939063755736,
+        "p90": 0.3193963374446338,
+        "maximum": 0.3193963374446338
+      },
+      "material_id": "Leather_062"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.5714095485494298,
+        "p90": 4.818157751421963,
+        "maximum": 5.5869289620225455
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.007494520322560109,
+        "p90": 0.13784908342047664,
+        "maximum": 0.18736938835898506
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.9411701642879153,
+        "p90": 3.1344664379848832,
+        "maximum": 3.350254495960269
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01888246708184768,
+        "p90": 0.03510130707860091,
+        "maximum": 0.047970513266382554
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.21624967842530501,
+        "p90": 0.49625896785949297,
+        "maximum": 0.49625896785949297
+      },
+      "material_id": "Leather_063"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 2.003378375373178,
+        "p90": 5.175040044796948,
+        "maximum": 5.474689531565195
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.017860492677433414,
+        "p90": 0.19827292259560414,
+        "maximum": 0.20941671789904037
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8600484236104342,
+        "p90": 3.4168644619157043,
+        "maximum": 3.572572855775186
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01522782491046278,
+        "p90": 0.046601489103242376,
+        "maximum": 0.07558630177272622
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.27533664738547875,
+        "p90": 0.6715499721182442,
+        "maximum": 0.6715499721182442
+      },
+      "material_id": "Leather_064"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.5474860568418858,
+        "p90": 5.117524230581742,
+        "maximum": 5.2025859168153
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.013886000405059926,
+        "p90": 0.15341803063513906,
+        "maximum": 0.19737397943952947
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.1128485116591214,
+        "p90": 3.255080081431535,
+        "maximum": 3.412050376031321
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02032199599259677,
+        "p90": 0.029779383194658515,
+        "maximum": 0.030354379629272527
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.19786921033784882,
+        "p90": 0.4491159701440515,
+        "maximum": 0.4491159701440515
+      },
+      "material_id": "Leather_065"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.9479593091345693,
+        "p90": 5.131496263563677,
+        "maximum": 6.66708506681921
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.0075584387898090565,
+        "p90": 0.12110020306755563,
+        "maximum": 0.20078059165129336
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.827124565521551,
+        "p90": 3.0993352370753033,
+        "maximum": 3.9563753786464506
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018899859789922195,
+        "p90": 0.023248410002167555,
+        "maximum": 0.030292632950437125
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.18266173993467869,
+        "p90": 0.22497760498237065,
+        "maximum": 0.22497760498237065
+      },
+      "material_id": "Leather_066"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.6815589763051274,
+        "p90": 3.0653127211350593,
+        "maximum": 3.2221330596700892
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.00940878655305347,
+        "p90": 0.027708169136310058,
+        "maximum": 0.028381319464931068
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.9293052813345282,
+        "p90": 3.2833284030575656,
+        "maximum": 3.3532545020679074
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02170141455013482,
+        "p90": 0.025434041443139137,
+        "maximum": 0.028954910237113374
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1355635886309579,
+        "p90": 0.3402324525200004,
+        "maximum": 0.3402324525200004
+      },
+      "material_id": "Leather_067"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.810671525868714,
+        "p90": 3.714794579492942,
+        "maximum": 3.769737834527874
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.013708155172823778,
+        "p90": 0.14673564180903026,
+        "maximum": 0.15209954453051666
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8760208349411656,
+        "p90": 2.831149595288189,
+        "maximum": 3.9378370224786234
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.017309016961110715,
+        "p90": 0.02831269227970481,
+        "maximum": 0.03543838004032206
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1191867195769779,
+        "p90": 0.3741977300116,
+        "maximum": 0.3741977300116
+      },
+      "material_id": "Leather_068"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.5978509602444584,
+        "p90": 4.795328507764616,
+        "maximum": 5.612458318920004
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.014274631981419275,
+        "p90": 0.18812342071880045,
+        "maximum": 0.2270758549037024
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.7227050158500326,
+        "p90": 3.1220861121120507,
+        "maximum": 3.172828076182076
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020699003164030602,
+        "p90": 0.026386480324596156,
+        "maximum": 0.03331276330671319
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.21161853900288166,
+        "p90": 0.3157787384690904,
+        "maximum": 0.3157787384690904
+      },
+      "material_id": "Leather_069"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.6954001241549528,
+        "p90": 3.7537417385950067,
+        "maximum": 5.229915369535636
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.009699610939878612,
+        "p90": 0.14660657594879845,
+        "maximum": 0.21029620966051513
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.947869114389246,
+        "p90": 2.8990345725293403,
+        "maximum": 3.0755642153606244
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.023481084076440888,
+        "p90": 0.03368541296070437,
+        "maximum": 0.03799593480698986
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.13270276205961304,
+        "p90": 0.1925463775017601,
+        "maximum": 0.1925463775017601
+      },
+      "material_id": "Leather_070"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.075501769661302,
+        "p90": 3.626125048159718,
+        "maximum": 4.358638355807662
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.015216585908200178,
+        "p90": 0.06466583539687354,
+        "maximum": 0.08485220027359519
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.873811301033627,
+        "p90": 3.4824907120061885,
+        "maximum": 3.5805635639600766
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.0192446293625583,
+        "p90": 0.026665572882885773,
+        "maximum": 0.031542537253162355
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.10235220854601912,
+        "p90": 0.13769813443740622,
+        "maximum": 0.13769813443740622
+      },
+      "material_id": "Leather_071"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.7340924176338445,
+        "p90": 4.975039187612092,
+        "maximum": 5.53782572434705
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.007846403471301297,
+        "p90": 0.19963215378475085,
+        "maximum": 0.21819147221088417
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.56137208851614,
+        "p90": 3.595823233545377,
+        "maximum": 3.927674070541873
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01643059894060055,
+        "p90": 0.0266944718608764,
+        "maximum": 0.026953228485477973
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.14239965764438106,
+        "p90": 0.1483444958381125,
+        "maximum": 0.1483444958381125
+      },
+      "material_id": "Leather_072"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.7603733545881393,
+        "p90": 4.975970499675041,
+        "maximum": 7.877457162412905
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.02184477215240603,
+        "p90": 0.18502006369210394,
+        "maximum": 0.2004087626414629
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9988140506987446,
+        "p90": 3.153210838057656,
+        "maximum": 3.493740012243701
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019698965973095218,
+        "p90": 0.0254578158956069,
+        "maximum": 0.03277829875396324
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1584103379126601,
+        "p90": 0.5466522553046552,
+        "maximum": 0.5466522553046552
+      },
+      "material_id": "Leather_073"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.1132018932811305,
+        "p90": 4.811266680431152,
+        "maximum": 5.565023277903304
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.014488687097767683,
+        "p90": 0.1849115597167583,
+        "maximum": 0.22579633422823595
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9368407041544953,
+        "p90": 3.5840573937889886,
+        "maximum": 3.727897021031211
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02292360482602833,
+        "p90": 0.05718651986814612,
+        "maximum": 0.2171374634950711
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.12688026247267023,
+        "p90": 0.205172107321027,
+        "maximum": 0.205172107321027
+      },
+      "material_id": "Leather_074"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.0597176296840534,
+        "p90": 5.576390461945352,
+        "maximum": 6.363769245723998
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.021684297957524676,
+        "p90": 0.032502384379891364,
+        "maximum": 0.13032899844362705
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.3978781382018584,
+        "p90": 2.9701449613518154,
+        "maximum": 3.019247867929914
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018862623789928566,
+        "p90": 0.0277677126406879,
+        "maximum": 0.029005525545165063
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11827480562248409,
+        "p90": 0.25009830344287964,
+        "maximum": 0.25009830344287964
+      },
+      "material_id": "Leather_075"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.0774677755448518,
+        "p90": 6.976331354015003,
+        "maximum": 7.156506109687961
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.011189708991452755,
+        "p90": 0.07227768472941393,
+        "maximum": 0.28400988993198045
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8390470665577852,
+        "p90": 3.1094004053768125,
+        "maximum": 3.1396725921346373
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018133075446143305,
+        "p90": 0.027955368298354093,
+        "maximum": 0.03263838168393095
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.35880109752253875,
+        "p90": 0.5699073653584584,
+        "maximum": 0.5699073653584584
+      },
+      "material_id": "Leather_076"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.689514872855946,
+        "p90": 4.682100188344939,
+        "maximum": 5.687573719730667
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.011582093840627533,
+        "p90": 0.19003906734340237,
+        "maximum": 0.22101740561464245
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.7550713480673188,
+        "p90": 3.5028062047397057,
+        "maximum": 3.9937950604705867
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.021155435703114223,
+        "p90": 0.027911222731379897,
+        "maximum": 0.029936607839010802
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.15416322663603643,
+        "p90": 0.30683014940386677,
+        "maximum": 0.30683014940386677
+      },
+      "material_id": "Leather_077"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.9063470132860529,
+        "p90": 5.218596686815481,
+        "maximum": 5.783160291051432
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.008001370388917014,
+        "p90": 0.18764540654628756,
+        "maximum": 0.22937129562578668
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.9211661092205938,
+        "p90": 4.1301238584365585,
+        "maximum": 4.266601252361215
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02096021793779154,
+        "p90": 0.02685663083814413,
+        "maximum": 0.030510833320873936
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11670487087670482,
+        "p90": 0.18387268544281699,
+        "maximum": 0.18387268544281699
+      },
+      "material_id": "Leather_078"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.3333088519568408,
+        "p90": 3.1607032287635186,
+        "maximum": 5.68304992163634
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010144670927973816,
+        "p90": 0.034636344887504326,
+        "maximum": 0.1239601179464467
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.986270122076176,
+        "p90": 3.5242542623910618,
+        "maximum": 3.891531779968374
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020613642936691958,
+        "p90": 0.025764955674688735,
+        "maximum": 0.02789924481651588
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.12150735131066419,
+        "p90": 0.4507465172000626,
+        "maximum": 0.4507465172000626
+      },
+      "material_id": "Leather_079"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.716977852047546,
+        "p90": 4.466400903442213,
+        "maximum": 5.267401205430473
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.011308144102881598,
+        "p90": 0.10486894236607712,
+        "maximum": 0.21459870926675143
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8505711455910234,
+        "p90": 3.2846818306177012,
+        "maximum": 3.922898520509156
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.022415091564424987,
+        "p90": 0.033696869635094,
+        "maximum": 0.042686484935811765
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11227887809187373,
+        "p90": 0.32240456172339155,
+        "maximum": 0.32240456172339155
+      },
+      "material_id": "Leather_080"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.5519634384521166,
+        "p90": 5.077890377495587,
+        "maximum": 5.752079979674613
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.016332774988303374,
+        "p90": 0.2024537763901201,
+        "maximum": 0.23372561197129593
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.973336288912934,
+        "p90": 3.739037067896435,
+        "maximum": 3.9096015796191224
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01854019869272405,
+        "p90": 0.031973777063877704,
+        "maximum": 0.037669032120116096
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.12418364564675825,
+        "p90": 0.18547117593533474,
+        "maximum": 0.18547117593533474
+      },
+      "material_id": "Leather_081"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.7800847078093236,
+        "p90": 4.129098932833891,
+        "maximum": 4.13696333018089
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.013605578931251085,
+        "p90": 0.03274495749591191,
+        "maximum": 0.07275833330547204
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.045452712337647,
+        "p90": 3.186875687652367,
+        "maximum": 3.497018270400569
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01914698119631289,
+        "p90": 0.02626979271894093,
+        "maximum": 0.034028157340233234
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11719808740730163,
+        "p90": 0.1630259841805685,
+        "maximum": 0.1630259841805685
+      },
+      "material_id": "Leather_082"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.1045411684155952,
+        "p90": 3.416159639006091,
+        "maximum": 4.872211945521969
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.01184142296973242,
+        "p90": 0.09998146592103926,
+        "maximum": 0.19582640654659217
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.0103094073995402,
+        "p90": 3.1352343180157427,
+        "maximum": 3.3851960831575907
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02461128895687919,
+        "p90": 0.027616829730515532,
+        "maximum": 0.031652096692216726
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.09804305806997043,
+        "p90": 0.30483562511611084,
+        "maximum": 0.30483562511611084
+      },
+      "material_id": "Leather_083"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.0574451250960055,
+        "p90": 4.2620669037366286,
+        "maximum": 5.411544428795241
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.013031571418566012,
+        "p90": 0.04453028573387136,
+        "maximum": 0.16862759543777991
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.853173318213846,
+        "p90": 3.4369430696154986,
+        "maximum": 3.9885802546995435
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019170537030205603,
+        "p90": 0.027338229382126107,
+        "maximum": 0.02947115226207135
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.11183075675905592,
+        "p90": 0.20491878317518114,
+        "maximum": 0.20491878317518114
+      },
+      "material_id": "Leather_084"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.9144687736792501,
+        "p90": 4.443522945707006,
+        "maximum": 5.605551195450242
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.007850277036938878,
+        "p90": 0.17190741974471915,
+        "maximum": 0.22742078114917158
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.995797538072381,
+        "p90": 3.1470846496324167,
+        "maximum": 3.9072678317074674
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.018555784881206978,
+        "p90": 0.02846813214414736,
+        "maximum": 0.029229532175124702
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.09663640991235524,
+        "p90": 0.16378631006912406,
+        "maximum": 0.16378631006912406
+      },
+      "material_id": "Leather_085"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.034822149849346,
+        "p90": 5.582818407285447,
+        "maximum": 7.437309989349369
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.015944910401702136,
+        "p90": 0.08694937427668947,
+        "maximum": 0.16344607889907506
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9121638257368307,
+        "p90": 3.828051784503144,
+        "maximum": 4.387644203959682
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01642751966165165,
+        "p90": 0.028190762730003843,
+        "maximum": 0.03130631168366975
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1297245564130012,
+        "p90": 0.33544646588994137,
+        "maximum": 0.33544646588994137
+      },
+      "material_id": "Leather_086"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 11,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.7333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.8206888633885963,
+        "p90": 4.92100685249107,
+        "maximum": 5.137215856412929
+      },
+      "between_mean_sd_n": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 0.016787197498048807,
+        "p90": 0.1953606544006519,
+        "maximum": 0.20652586374009305
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.9700285293958724,
+        "p90": 3.3803764215934837,
+        "maximum": 3.6475888935845044
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02168295731914844,
+        "p90": 0.0366658619932376,
+        "maximum": 0.04511399488847592
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.16699160809702332,
+        "p90": 0.258501803754552,
+        "maximum": 0.258501803754552
+      },
+      "material_id": "Leather_087"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.9545223138114167,
+        "p90": 4.11650965413947,
+        "maximum": 4.341504642279191
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.013326203539222597,
+        "p90": 0.164117036619105,
+        "maximum": 0.18113383735169158
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.8967422289674174,
+        "p90": 3.791150082562579,
+        "maximum": 4.275587052867165
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.016396682022681342,
+        "p90": 0.026800887649984208,
+        "maximum": 0.031761257740855725
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.10001350333930657,
+        "p90": 0.18297266019683014,
+        "maximum": 0.18297266019683014
+      },
+      "material_id": "Leather_088"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.2381172813677694,
+        "p90": 2.900664038842762,
+        "maximum": 4.684580475072534
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010309228093157097,
+        "p90": 0.12019377509491672,
+        "maximum": 0.188207413015306
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.974362917700359,
+        "p90": 4.065307572740454,
+        "maximum": 4.329249133148613
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020768358874261338,
+        "p90": 0.042295145879243386,
+        "maximum": 0.0552194160751907
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.16171266363763978,
+        "p90": 0.5107740442692298,
+        "maximum": 0.5107740442692298
+      },
+      "material_id": "Leather_089"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.1571603307125644,
+        "p90": 4.276653641581082,
+        "maximum": 4.5778974988362835
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.013568060973517511,
+        "p90": 0.16746435857340378,
+        "maximum": 0.1842110741027555
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.0114924125011644,
+        "p90": 3.0208048591099894,
+        "maximum": 3.712513720021747
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01990413392960389,
+        "p90": 0.027135837125527237,
+        "maximum": 0.029378218596084894
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.26586503837491227,
+        "p90": 0.5183254905313806,
+        "maximum": 0.5183254905313806
+      },
+      "material_id": "Leather_090"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "fixed_first_stage": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.2544714988631216,
+        "p90": 6.3599654171636155,
+        "maximum": 7.7529233629036804
+      },
+      "between_mean_sd_n": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 0.014691605908319976,
+        "p90": 0.14362907052033555,
+        "maximum": 0.24963530286410665
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 13,
+        "n_materials": 1,
+        "median": 1.7999209030145045,
+        "p90": 3.3489707329965603,
+        "maximum": 3.413043420194549
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.019760463732442567,
+        "p90": 0.026950314342141058,
+        "maximum": 0.031482494039470905
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.20136492329655375,
+        "p90": 0.2513437290527024,
+        "maximum": 0.2513437290527024
+      },
+      "material_id": "Leather_091"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.6034799715287409,
+        "p90": 4.460239108594273,
+        "maximum": 4.544216875480997
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.009816737734730546,
+        "p90": 0.13694274656153324,
+        "maximum": 0.1808265399659165
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.281097095278613,
+        "p90": 3.428369092942801,
+        "maximum": 3.4599512971823865
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01734707140029021,
+        "p90": 0.029235342211035478,
+        "maximum": 0.11925311317752157
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.17231432154828083,
+        "p90": 0.3506476506380748,
+        "maximum": 0.3506476506380748
+      },
+      "material_id": "Leather_092"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.3106031900442097,
+        "p90": 5.114304681927858,
+        "maximum": 5.8860810437159765
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.01877396725117946,
+        "p90": 0.18982706002519786,
+        "maximum": 0.22967126472819852
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8913275729366605,
+        "p90": 3.5052847264683002,
+        "maximum": 3.867730181651177
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02017665558293235,
+        "p90": 0.025527056241907608,
+        "maximum": 0.03261598712815088
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.3943650145379245,
+        "p90": 0.6431203436733239,
+        "maximum": 0.6431203436733239
+      },
+      "material_id": "Leather_093"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.3351764977319056,
+        "p90": 6.099166019402429,
+        "maximum": 7.302787842261622
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.013071143160119847,
+        "p90": 0.19622435527934354,
+        "maximum": 0.2399817881211178
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8227860213603029,
+        "p90": 2.9753890117064428,
+        "maximum": 3.444455819826363
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.01976105573630915,
+        "p90": 0.02938964169732755,
+        "maximum": 0.03404194061636714
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1416141516530235,
+        "p90": 0.15740940195703987,
+        "maximum": 0.15740940195703987
+      },
+      "material_id": "Leather_094"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.9911360159786536,
+        "p90": 4.731891326138036,
+        "maximum": 6.193563951500907
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.013385041697341152,
+        "p90": 0.11198883490479156,
+        "maximum": 0.2520292184511883
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.075311993978157,
+        "p90": 3.4996122104584226,
+        "maximum": 3.616992346669756
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02030037212139307,
+        "p90": 0.03371752356633488,
+        "maximum": 0.05138698878232513
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.10625898942926468,
+        "p90": 0.16184288303946476,
+        "maximum": 0.16184288303946476
+      },
+      "material_id": "Leather_095"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.8471185477806958,
+        "p90": 4.149058758941543,
+        "maximum": 5.090874393367196
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.009003262151401747,
+        "p90": 0.16388181726734988,
+        "maximum": 0.20607058817112336
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.0057302932671357,
+        "p90": 3.5905664371256063,
+        "maximum": 4.116497921280695
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.021980942266112902,
+        "p90": 0.029451986330680496,
+        "maximum": 0.036041952843314004
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1831519153877982,
+        "p90": 0.33486143711561417,
+        "maximum": 0.33486143711561417
+      },
+      "material_id": "Leather_096"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "fixed_first_stage": {
+        "found": 14,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.9333333333333333
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 2.0009120502981497,
+        "p90": 5.500869941484022,
+        "maximum": 7.795840224823929
+      },
+      "between_mean_sd_n": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 0.013384259121768305,
+        "p90": 0.19937013256039252,
+        "maximum": 0.2170222219637747
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 14,
+        "n_materials": 1,
+        "median": 1.766707130384877,
+        "p90": 3.0923227405528646,
+        "maximum": 3.2054398673792757
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.023901989959355528,
+        "p90": 0.04009295131129733,
+        "maximum": 0.0934637302373636
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.13126063542995886,
+        "p90": 0.18121544153246394,
+        "maximum": 0.18121544153246394
+      },
+      "material_id": "Leather_097"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 11,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.7333333333333333
+      },
+      "all_stages": {
+        "found": 11,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.7333333333333333
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 2.2458483438576073,
+        "p90": 4.849442833490318,
+        "maximum": 6.503901473488214
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.012858044314090104,
+        "p90": 0.17613711772631627,
+        "maximum": 0.2657417992106525
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9755809797813102,
+        "p90": 2.932570523958884,
+        "maximum": 3.133982457798714
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.020783973454304862,
+        "p90": 0.028401761277597696,
+        "maximum": 0.4166424966488
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.16224774330711217,
+        "p90": 0.3443595236801674,
+        "maximum": 0.3443595236801674
+      },
+      "material_id": "Leather_098"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.0198400654908397,
+        "p90": 4.44572094084268,
+        "maximum": 4.811812999950492
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.010375766007216456,
+        "p90": 0.1644299218857759,
+        "maximum": 0.17504818467228225
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.9250010063205598,
+        "p90": 3.1488057513582484,
+        "maximum": 3.354974743436646
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.017137081437996245,
+        "p90": 0.032150327172538476,
+        "maximum": 0.033125610104444383
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.07262113664803231,
+        "p90": 0.21757460446071117,
+        "maximum": 0.21757460446071117
+      },
+      "material_id": "Leather_099"
+    },
+    {
+      "groups": 15,
+      "evaluable": 15,
+      "common_stage": {
+        "found": 15,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 13,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8666666666666667
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 15,
+        "unknown": 0,
+        "fraction": 0.8
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.1773257447598686,
+        "p90": 4.527008141841782,
+        "maximum": 5.405875169430387
+      },
+      "between_mean_sd_n": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 0.011384722607598695,
+        "p90": 0.04939331190510579,
+        "maximum": 0.17777828238835483
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 15,
+        "n_materials": 1,
+        "median": 1.8361966664831444,
+        "p90": 3.137305284449101,
+        "maximum": 3.2444228732706777
+      },
+      "translation_nrms_pct": {
+        "n_valid": 11,
+        "n_materials": 1,
+        "median": 0.02342134337526539,
+        "p90": 0.03272281163912117,
+        "maximum": 0.4686335252381298
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 4,
+        "n_materials": 1,
+        "median": 0.1657836092474014,
+        "p90": 0.2930396995337007,
+        "maximum": 0.2930396995337007
+      },
+      "material_id": "Leather_100"
+    }
+  ],
+  "by_condition": [
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "fixed_first_stage": {
+        "found": 95,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.95
+      },
+      "all_stages": {
+        "found": 94,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.94
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 2.1276597228306287,
+        "p90": 4.849442833490318,
+        "maximum": 6.66708506681921
+      },
+      "between_mean_sd_n": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 0.010977327457880695,
+        "p90": 0.024346846084563667,
+        "maximum": 0.03374535456675762
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 2.7953748066118624,
+        "p90": 3.4168644619157043,
+        "maximum": 3.922898520509156
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.014643132722590909,
+        "p90": 0.018296945440861214,
+        "maximum": 0.020899277317023637
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 1,
+      "condition_folder": "S01",
+      "target_force_n": 0.5
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "fixed_first_stage": {
+        "found": 98,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.98
+      },
+      "all_stages": {
+        "found": 95,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.95
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 2.3192655227636823,
+        "p90": 5.2025859168153,
+        "maximum": 6.987979013944712
+      },
+      "between_mean_sd_n": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 0.012050053852195486,
+        "p90": 0.026471894385019443,
+        "maximum": 0.033964763779859616
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 2.7591131190879907,
+        "p90": 3.370228685819882,
+        "maximum": 3.969380919515677
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.018152387313909592,
+        "p90": 0.02370306859571578,
+        "maximum": 0.0273848916178954
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 2,
+      "condition_folder": "S02",
+      "target_force_n": 0.5
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 1.96912358656324,
+        "p90": 4.73438790360687,
+        "maximum": 5.892406254030718
+      },
+      "between_mean_sd_n": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.07909140820255069,
+        "p90": 0.18652953837221956,
+        "maximum": 0.2347433768685646
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.6742414494095471,
+        "p90": 1.2359411280084047,
+        "maximum": 1.5865513418289765
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.014784530038341194,
+        "p90": 0.018912938232823463,
+        "maximum": 0.020681154327703274
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 3,
+      "condition_folder": "S03",
+      "target_force_n": 4.0
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 1.42504909332994,
+        "p90": 4.92100685249107,
+        "maximum": 7.619407862309245
+      },
+      "between_mean_sd_n": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.05762128966631756,
+        "p90": 0.1953606544006519,
+        "maximum": 0.309341353180757
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.734423105786706,
+        "p90": 1.191518166541593,
+        "maximum": 1.8238959938844563
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.0192919967051285,
+        "p90": 0.02403475863719329,
+        "maximum": 0.02817264202987451
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 4,
+      "condition_folder": "S04",
+      "target_force_n": 4.0
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 97,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.97
+      },
+      "fixed_first_stage": {
+        "found": 93,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.93
+      },
+      "all_stages": {
+        "found": 92,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.92
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 97,
+        "n_materials": 97,
+        "median": 1.4225268525942658,
+        "p90": 3.8081131330999796,
+        "maximum": 6.550196930185751
+      },
+      "between_mean_sd_n": {
+        "n_valid": 97,
+        "n_materials": 97,
+        "median": 0.0073071889272320716,
+        "p90": 0.019725527200621904,
+        "maximum": 0.03257935578123447
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 97,
+        "n_materials": 97,
+        "median": 3.0954636901082964,
+        "p90": 3.616992346669756,
+        "maximum": 4.1301238584365585
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.026144773418154726,
+        "p90": 0.042686484935811765,
+        "maximum": 0.39703287161778655
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 5,
+      "condition_folder": "S05",
+      "target_force_n": 0.5
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 94,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.94
+      },
+      "fixed_first_stage": {
+        "found": 88,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.88
+      },
+      "all_stages": {
+        "found": 87,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.87
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 94,
+        "n_materials": 94,
+        "median": 1.7445561787346255,
+        "p90": 4.120105068989284,
+        "maximum": 6.8586322561577795
+      },
+      "between_mean_sd_n": {
+        "n_valid": 94,
+        "n_materials": 94,
+        "median": 0.008871138315503622,
+        "p90": 0.021344659143275196,
+        "maximum": 0.034716330201646
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 94,
+        "n_materials": 94,
+        "median": 3.0826665755156966,
+        "p90": 3.802363705177794,
+        "maximum": 4.387644203959682
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.029235342211035478,
+        "p90": 0.04781478819989678,
+        "maximum": 0.4686335252381298
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 6,
+      "condition_folder": "S06",
+      "target_force_n": 0.5
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.5716136756581965,
+        "p90": 3.714794579492942,
+        "maximum": 7.882794389411355
+      },
+      "between_mean_sd_n": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.023866524383754677,
+        "p90": 0.1503120866972667,
+        "maximum": 0.3203026077783283
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 1.311793414144219,
+        "p90": 1.641076148014416,
+        "maximum": 1.8030691308877824
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.020676486705035812,
+        "p90": 0.02721288290542737,
+        "maximum": 0.24606079943456577
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 7,
+      "condition_folder": "S07",
+      "target_force_n": 4.0
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.8346057184114208,
+        "p90": 3.6862350813173164,
+        "maximum": 5.605551195450242
+      },
+      "between_mean_sd_n": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.034636344887504326,
+        "p90": 0.15103379019832253,
+        "maximum": 0.22742078114917158
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 1.2616624515940387,
+        "p90": 1.6238552730498217,
+        "maximum": 2.0013408516251827
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.023312131576842497,
+        "p90": 0.027957123429851835,
+        "maximum": 0.16923844698837107
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 8,
+      "condition_folder": "S08",
+      "target_force_n": 4.0
+    },
+    {
+      "groups": 100,
+      "evaluable": 99,
+      "common_stage": {
+        "found": 97,
+        "evaluated": 99,
+        "unknown": 1,
+        "fraction": 0.9797979797979798
+      },
+      "fixed_first_stage": {
+        "found": 46,
+        "evaluated": 99,
+        "unknown": 1,
+        "fraction": 0.46464646464646464
+      },
+      "all_stages": {
+        "found": 4,
+        "evaluated": 99,
+        "unknown": 1,
+        "fraction": 0.04040404040404041
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 97,
+        "n_materials": 97,
+        "median": 1.877294731794948,
+        "p90": 4.276653641581082,
+        "maximum": 5.411544428795241
+      },
+      "between_mean_sd_n": {
+        "n_valid": 97,
+        "n_materials": 97,
+        "median": 0.009442510317089068,
+        "p90": 0.02177906110346884,
+        "maximum": 0.026592011982960816
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 97,
+        "n_materials": 97,
+        "median": 2.8396217042998018,
+        "p90": 3.413043420194549,
+        "maximum": 4.275587052867165
+      },
+      "translation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 0.1948383389189779,
+        "p90": 0.34758079702313444,
+        "maximum": 0.5132680282502289
+      },
+      "source_protocol_ordinal": 9,
+      "condition_folder": "T01",
+      "target_force_n": 0.5
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "all_stages": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.999081692888731,
+        "p90": 5.8860810437159765,
+        "maximum": 6.976331354015003
+      },
+      "between_mean_sd_n": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.04159924463270613,
+        "p90": 0.23566734125631647,
+        "maximum": 0.28400988993198045
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 1.8771839185393016,
+        "p90": 1.981192701887912,
+        "maximum": 2.1659202005724105
+      },
+      "translation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.1781378677780044,
+        "p90": 0.30553141805294,
+        "maximum": 0.45315738641023895
+      },
+      "source_protocol_ordinal": 10,
+      "condition_folder": "T02",
+      "target_force_n": 4.0
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 74,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.74
+      },
+      "fixed_first_stage": {
+        "found": 43,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.43
+      },
+      "all_stages": {
+        "found": 12,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.12
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 74,
+        "n_materials": 74,
+        "median": 1.3693350715310013,
+        "p90": 4.004792977432731,
+        "maximum": 6.363769245723998
+      },
+      "between_mean_sd_n": {
+        "n_valid": 74,
+        "n_materials": 74,
+        "median": 0.00721702700103699,
+        "p90": 0.02023324214327071,
+        "maximum": 0.03249040168109982
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 74,
+        "n_materials": 74,
+        "median": 2.8266563000407756,
+        "p90": 3.470006108407446,
+        "maximum": 4.065307572740454
+      },
+      "translation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 11,
+      "condition_folder": "P01",
+      "target_force_n": 0.5
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "all_stages": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.5953541576141173,
+        "p90": 5.210744384618999,
+        "maximum": 6.177308418429409
+      },
+      "between_mean_sd_n": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.02463602591581954,
+        "p90": 0.20733865872416118,
+        "maximum": 0.24831141114030955
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 1.9006916000755163,
+        "p90": 1.9983197833342707,
+        "maximum": 3.019247867929914
+      },
+      "translation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 12,
+      "condition_folder": "P02",
+      "target_force_n": 4.0
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "fixed_first_stage": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "all_stages": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 0.7680388440601664,
+        "p90": 5.631089401147459,
+        "maximum": 7.795840224823929
+      },
+      "between_mean_sd_n": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 0.008204718773068819,
+        "p90": 0.05865167947042961,
+        "maximum": 0.08025107031301687
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 1.7707163841873086,
+        "p90": 2.1228811343453606,
+        "maximum": 2.4375300505752815
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.014284395171540676,
+        "p90": 0.01986513823817656,
+        "maximum": 0.023121577582279455
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 0,
+        "n_materials": 0,
+        "median": null,
+        "p90": null,
+        "maximum": null
+      },
+      "source_protocol_ordinal": 13,
+      "condition_folder": "L1",
+      "target_force_n": 1.0
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "fixed_first_stage": {
+        "found": 96,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.96
+      },
+      "all_stages": {
+        "found": 95,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.95
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 0.6373981021561608,
+        "p90": 1.9681496706228832,
+        "maximum": 7.877457162412905
+      },
+      "between_mean_sd_n": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 0.006848749820215476,
+        "p90": 0.020405430139101993,
+        "maximum": 0.0807032289489152
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 99,
+        "n_materials": 99,
+        "median": 1.655149637064697,
+        "p90": 1.9631812443138754,
+        "maximum": 3.253396016740627
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.024788601403670625,
+        "p90": 0.03359938549038775,
+        "maximum": 0.3171330259688264
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.15206616851598478,
+        "p90": 0.444416836779446,
+        "maximum": 0.6715499721182442
+      },
+      "source_protocol_ordinal": 14,
+      "condition_folder": "L2",
+      "target_force_n": 1.0
+    },
+    {
+      "groups": 100,
+      "evaluable": 100,
+      "common_stage": {
+        "found": 100,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 1.0
+      },
+      "fixed_first_stage": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "all_stages": {
+        "found": 99,
+        "evaluated": 100,
+        "unknown": 0,
+        "fraction": 0.99
+      },
+      "between_mean_cv_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.9027030690848772,
+        "p90": 2.7011959086733497,
+        "maximum": 7.796735608966168
+      },
+      "between_mean_sd_n": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.009621352720858478,
+        "p90": 0.02853636577614499,
+        "maximum": 0.07971458907330373
+      },
+      "within_sd_rms_target_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 1.808896554969046,
+        "p90": 2.1283467541234096,
+        "maximum": 4.214205251916153
+      },
+      "translation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.017591626728145363,
+        "p90": 0.026027080211364552,
+        "maximum": 0.2864643691561691
+      },
+      "rotation_nrms_pct": {
+        "n_valid": 100,
+        "n_materials": 100,
+        "median": 0.12842333691140045,
+        "p90": 0.5431056927543289,
+        "maximum": 0.8476448944774854
+      },
+      "source_protocol_ordinal": 15,
+      "condition_folder": "L3",
+      "target_force_n": 1.0
+    }
+  ],
+  "record_coverage": {
+    "found": 4464,
+    "evaluated": 4499,
+    "total": 4500
+  },
+  "primary_rule": {
+    "rule_id": "L1000ms_B10pct_SD5pct",
+    "window_seconds": 1.0,
+    "window_bins": 50,
+    "band_fraction": 0.1,
+    "sd_fraction": 0.05,
+    "drift_fraction": 0.05,
+    "minimum_inband_count": 48,
+    "primary": true
+  },
+  "force_outcomes": {
+    "1": 100,
+    "2": 100,
+    "3": 100,
+    "4": 100,
+    "5": 100,
+    "6": 100,
+    "7": 100,
+    "8": 100,
+    "9": 99,
+    "10": 100,
+    "11": 100,
+    "12": 100,
+    "13": 100,
+    "14": 100,
+    "15": 100
+  }
+}
