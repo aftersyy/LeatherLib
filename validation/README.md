@@ -1,6 +1,10 @@
 # Technical validation
 
-These routines reproduce the analyses bundled with the source release. Their reference inputs use public specimen and trial IDs. The three catalog files and the full recordings are distributed separately from the code. Use Python 3.11 with `python -m pip install -r requirements-validation.txt`. Run all commands at the repository root. Write outputs to a separate folder.
+These routines reproduce the analyses bundled with the source release. Their reference inputs use public specimen and trial IDs. The three catalog files and the full recordings are distributed separately from the code. For repeatability and hardness, use Python 3.11 with `python -m pip install -r requirements-validation.txt`. Run all commands at the repository root. Write outputs to a separate folder.
+
+## Visuotactile fields (Figs. 8 and 9)
+
+The [visuotactile guide](visuotactile/README.md) gives the two commands for extracting optical flow and displacement-gradient eigenvalues directly from the released MP4 and HDF5 files. Use a separate Python 3.11 environment with [these dependencies](visuotactile/requirements.txt). Both examples run without a vendor SDK or sensor.
 
 ## Repeatability and timing
 
@@ -33,9 +37,9 @@ The first command uses the catalog and the archived optical responses in `refere
 
 The trainer writes the observed results before comparing them with the reference files. A difference produces a nonzero exit, `validation.json` and per-table difference files. The comparison uses absolute tolerance 1e−12 and requires identical held-out labels. Platform-specific comparisons on macOS arm64 differed from the archived results for 4 of 11,250 predictions with refitted features and 1 of 11,250 with the archived features. The reference files remain unchanged apart from mapping identifiers and removing administrative fields.
 
-## Optional optical processing
+## Optional video processing for hardness classification
 
-Full optical recomputation requires the separately supplied FM SDK 1.3.1.2, a matching instrument serial provided via `LEATHERLIB_FM_SERIAL`, the SDK's Windows Python 3.11 environment and the original MP4 recordings. The maintained adapter verifies SDK resource hashes and applies the recorded sensor geometry. It performs file processing only. The repository contains no vendor libraries or instrument serial numbers.
+Regenerating the hardness response measurements from video requires the separately supplied FM SDK 1.3.1.2, a matching instrument serial provided via `LEATHERLIB_FM_SERIAL`, the SDK's Windows Python 3.11 environment and the original MP4 recordings. The maintained adapter verifies SDK resource hashes and applies the recorded sensor geometry. It performs file processing only. The repository contains no vendor libraries or instrument serial numbers.
 
 ```shell
 python validation/hardness/optical/recompute_responses.py --dataset-root ../LeatherLib_Dataset --sdk-dir /path/to/FM_SDK --output-dir ../optical
