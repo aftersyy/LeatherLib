@@ -41,6 +41,7 @@ The frame index refers to the corresponding MP4. Force samples retain their nati
 | Refit clock segments and compare 27 published alignment arrays | [recompute_alignment.py](processing/recompute_alignment.py) |
 | Export a per-frame CSV with force intervals, statistics and poses | [export_aligned_frames.py](processing/export_aligned_frames.py) |
 | Compute contact candidates, stage intersections and scan support | [derive_annotations.py](processing/derive_annotations.py) |
+| Compute optical flow and displacement-gradient eigenvalues from MP4 and HDF5 (Figs. 8 and 9, SDK-free) | [Visuotactile analysis](validation/visuotactile/README.md) |
 | Reproduce motion repeatability and hardness experiments | [Validation guide](validation/README.md) |
 | Convert the original package and verify checksums | [Build guide](BUILD.md) |
 
@@ -60,4 +61,4 @@ Tests generate temporary streams and assemble one specimen with all 45 trials. N
 
 ## Licensing
 
-Original software is distributed under the [MIT License](LICENSE). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the research data, numerical reference files and dataset documentation. Cite the authors and version specified in the Science Data Bank record. Third-party software remains subject to its own terms. The optional optical recomputation requires a separately obtained FM SDK.
+Original software is distributed under the [MIT License](LICENSE). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the research data, numerical reference files and dataset documentation. Cite the authors and version specified in the Science Data Bank record. Third-party software remains subject to its own terms. The optional step that regenerates hardness response measurements from video uses a separately obtained FM SDK.
