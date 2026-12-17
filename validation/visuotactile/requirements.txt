@@ -1,0 +1,7 @@
+# CPython 3.11, one OpenCV wheel per environment
+numpy==1.26.4
+scipy==1.12.0
+h5py==3.12.1
+matplotlib==3.8.3
+pillow==10.2.0
+opencv-contrib-python==4.10.0.84
