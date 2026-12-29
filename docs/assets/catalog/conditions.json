@@ -1,0 +1,219 @@
+{
+  "P01": {
+    "interaction_type": "press",
+    "steps": [
+      {
+        "action": "normal_indentation",
+        "target_normal_force_n": 0.5,
+        "action_duration_ms": 5000
+      }
+    ]
+  },
+  "P02": {
+    "interaction_type": "press",
+    "steps": [
+      {
+        "action": "normal_indentation",
+        "target_normal_force_n": 4.0,
+        "action_duration_ms": 5000
+      }
+    ]
+  },
+  "S01": {
+    "interaction_type": "slide",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 0.5,
+        "target_velocity_mm_s": 2.0,
+        "target_travel_mm": 40,
+        "direction": "transverse",
+        "reciprocating": false
+      }
+    ]
+  },
+  "S02": {
+    "interaction_type": "slide",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 0.5,
+        "target_velocity_mm_s": 4.0,
+        "target_travel_mm": 40,
+        "direction": "transverse",
+        "reciprocating": false
+      }
+    ]
+  },
+  "S03": {
+    "interaction_type": "slide",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 4.0,
+        "target_velocity_mm_s": 2.0,
+        "target_travel_mm": 40,
+        "direction": "transverse",
+        "reciprocating": false
+      }
+    ]
+  },
+  "S04": {
+    "interaction_type": "slide",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 4.0,
+        "target_velocity_mm_s": 4.0,
+        "target_travel_mm": 40,
+        "direction": "transverse",
+        "reciprocating": false
+      }
+    ]
+  },
+  "S05": {
+    "interaction_type": "slide",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 0.5,
+        "target_velocity_mm_s": 2.0,
+        "target_travel_mm": 40,
+        "direction": "longitudinal",
+        "reciprocating": false
+      }
+    ]
+  },
+  "S06": {
+    "interaction_type": "slide",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 0.5,
+        "target_velocity_mm_s": 4.0,
+        "target_travel_mm": 40,
+        "direction": "longitudinal",
+        "reciprocating": false
+      }
+    ]
+  },
+  "S07": {
+    "interaction_type": "slide",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 4.0,
+        "target_velocity_mm_s": 2.0,
+        "target_travel_mm": 40,
+        "direction": "longitudinal",
+        "reciprocating": false
+      }
+    ]
+  },
+  "S08": {
+    "interaction_type": "slide",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 4.0,
+        "target_velocity_mm_s": 4.0,
+        "target_travel_mm": 40,
+        "direction": "longitudinal",
+        "reciprocating": false
+      }
+    ]
+  },
+  "T01": {
+    "interaction_type": "torsion",
+    "steps": [
+      {
+        "action": "torsional_shear",
+        "target_normal_force_n": 0.5,
+        "target_angular_velocity_deg_s": 10,
+        "rotation_amplitude_deg": 45
+      }
+    ]
+  },
+  "T02": {
+    "interaction_type": "torsion",
+    "steps": [
+      {
+        "action": "torsional_shear",
+        "target_normal_force_n": 4.0,
+        "target_angular_velocity_deg_s": 10,
+        "rotation_amplitude_deg": 45
+      }
+    ]
+  },
+  "L1": {
+    "interaction_type": "long_sequence",
+    "steps": [
+      {
+        "action": "normal_indentation",
+        "target_normal_force_n": 1,
+        "action_duration_ms": 200
+      },
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 1,
+        "target_velocity_mm_s": 2,
+        "target_travel_mm": 40,
+        "direction": "transverse",
+        "reciprocating": true
+      },
+      {
+        "action": "normal_indentation",
+        "target_normal_force_n": 1,
+        "action_duration_ms": 200
+      }
+    ]
+  },
+  "L2": {
+    "interaction_type": "long_sequence",
+    "steps": [
+      {
+        "action": "normal_indentation",
+        "target_normal_force_n": 1,
+        "action_duration_ms": 200
+      },
+      {
+        "action": "torsional_shear",
+        "target_normal_force_n": 1,
+        "target_angular_velocity_deg_s": 5,
+        "rotation_amplitude_deg": 45
+      },
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 1,
+        "target_velocity_mm_s": 4,
+        "target_travel_mm": 40,
+        "direction": "longitudinal",
+        "reciprocating": false
+      }
+    ]
+  },
+  "L3": {
+    "interaction_type": "long_sequence",
+    "steps": [
+      {
+        "action": "lateral_sliding",
+        "target_normal_force_n": 1,
+        "target_velocity_mm_s": 4,
+        "target_travel_mm": 40,
+        "direction": "transverse",
+        "reciprocating": false
+      },
+      {
+        "action": "torsional_shear",
+        "target_normal_force_n": 1,
+        "target_angular_velocity_deg_s": 5,
+        "rotation_amplitude_deg": 45
+      },
+      {
+        "action": "normal_indentation",
+        "target_normal_force_n": 1,
+        "action_duration_ms": 200
+      }
+    ]
+  }
+}

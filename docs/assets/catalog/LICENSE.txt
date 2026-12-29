@@ -1,0 +1,11 @@
+LeatherLib data
+
+The data and accompanying documentation are licensed under the Creative Commons
+Attribution 4.0 International license (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Use the creator list and permanent link on the Science Data Bank record for
+attribution. Link to the license and indicate any changes. The accompanying
+Python example is distributed under its own MIT notice.

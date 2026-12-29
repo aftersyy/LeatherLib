@@ -1,0 +1,22 @@
+{
+  "title": "LeatherLib: Multimodal surface and tactile measurements of 100 leather specimens",
+  "schema_version": "1.0",
+  "data_license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "specimen_count": 100,
+  "condition_count": 15,
+  "recording_count": 4500,
+  "rgb_count": 100,
+  "scan_count": 200,
+  "repeats_per_condition": 3,
+  "trial_key": [
+    "specimen_id",
+    "condition_code",
+    "repeat_index"
+  ],
+  "totals": {
+    "image_frames": 18973290,
+    "motion_rows": 40013480,
+    "force_rows": 333020730
+  }
+}
